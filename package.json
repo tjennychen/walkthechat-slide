@@ -1,0 +1,29 @@
+{
+  "name": "walkthechat-slide",
+  "version": "0.1.0",
+  "description": "WalktheChat Slide: turn one file into a house-style slide deck plus a print PDF and an editable PowerPoint, in one shot. Agent-native: install once, then direct one sub-agent per slide from inside your own AI coding agent.",
+  "bin": {
+    "walkthechat-slide": "bin/walkthechat-slide.js",
+    "wtc-slide": "bin/walkthechat-slide.js"
+  },
+  "files": [
+    "bin/**/*",
+    "scripts/**/*",
+    "payload/**/*",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "slides",
+    "deck",
+    "pptx",
+    "powerpoint",
+    "pdf",
+    "presentation",
+    "ai-agent",
+    "claude-code"
+  ]
+}

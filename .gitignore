@@ -1,0 +1,10 @@
+node_modules/
+.test/
+work/
+*.deck.html
+*.deck.pdf
+*.deck.pptx
+*.layout.json
+_render_s*.html
+.shot_*.html
+.DS_Store
